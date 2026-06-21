@@ -76,7 +76,7 @@
     "mime": "^3.0.0",
     "minimatch": "3.1.2",
     "mocha": "7.0.1",
-    "multer": "1.4.4",
+    "multer": "2.2.0",
     "ordinal": "1.0.3",
     "react-15.6.1": "npm:react@15.6.1",
     "react-16.0.0": "npm:react@16.0.0",
@@ -90,7 +90,7 @@
     "underscore.string": "3.3.6",
     "url-parse": "1.5.10",
     "vanilla-text-mask": "5.1.1",
-    "vite": "5.2.11",
+    "vite": "6.4.3",
     "vitest": "^2.1.8",
     "webpack": "^5.88.2",
     "zone.js": "0.9.0"
