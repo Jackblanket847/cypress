@@ -2,7 +2,7 @@
   "name": "webpack4_wds4-react",
   "version": "0.0.0-test",
   "devDependencies": {
-    "@babel/core": "^7.26.0",
+    "@babel/core": "^7.29.6",
     "@babel/preset-env": "^7.26.0",
     "@babel/preset-react": "^7.25.9",
     "@cypress/webpack-dev-server": "file:../../../npm/webpack-dev-server",
